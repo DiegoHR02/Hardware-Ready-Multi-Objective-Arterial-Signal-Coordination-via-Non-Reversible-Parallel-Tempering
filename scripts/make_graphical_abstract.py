@@ -183,7 +183,7 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
             0.929,
             title,
             color="white",
-            fontsize=7.0,
+            fontsize=6.2,
             fontweight="bold",
             ha="center",
             va="center",
@@ -231,9 +231,9 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
     ax1.annotate(
         "TLS 1",
         xy=(xs[0], ys[0]),
-        xytext=(3, -9.5),
+        xytext=(3, -9.0),
         textcoords="offset points",
-        fontsize=5.6,
+        fontsize=4.9,
         fontweight="bold",
         color="#0f172a",
         ha="center",
@@ -247,13 +247,13 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
         "TLS 10 (3φ)",
         xy=(xs[-1], ys[-1]),
         xytext=(xs[-1] + 90.0, ys[-1] + 1080.0),
-        fontsize=5.5,
+        fontsize=4.8,
         fontweight="bold",
         color="#b45309",
         ha="center",
         va="center",
-        bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="#f59e0b", lw=0.5, alpha=0.96),
-        arrowprops=dict(arrowstyle="-|>", color="#b45309", lw=0.68, shrinkA=2, shrinkB=3.5),
+        bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="#f59e0b", lw=0.48, alpha=0.96),
+        arrowprops=dict(arrowstyle="-|>", color="#b45309", lw=0.65, shrinkA=2, shrinkB=3.5),
         zorder=8,
     )
 
@@ -262,7 +262,7 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
         xmin + 140.0,
         ymax - 110.0,
         "W (Ucú)",
-        fontsize=5.6,
+        fontsize=4.9,
         fontweight="bold",
         color="#334155",
         ha="left",
@@ -274,7 +274,7 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
         xmax - 120.0,
         ymin + 115.0,
         "E (Canek / Periférico)",
-        fontsize=5.3,
+        fontsize=4.65,
         fontweight="bold",
         color="#334155",
         ha="right",
@@ -291,32 +291,32 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
         xytext=(nx, ny - 40.0),
         ha="center",
         va="center",
-        fontsize=6.0,
+        fontsize=5.3,
         fontweight="bold",
         color="#1e293b",
-        arrowprops=dict(arrowstyle="-|>", color="#1e293b", lw=0.8),
+        arrowprops=dict(arrowstyle="-|>", color="#1e293b", lw=0.75),
         zorder=8,
     )
 
     # 1 km scale bar in lower-left
     sb_x0 = xmin + 260.0
     sb_y0 = ymin + 240.0
-    ax1.plot([sb_x0, sb_x0 + 1000.0], [sb_y0, sb_y0], color="#0f172a", lw=1.2, zorder=8)
-    ax1.plot([sb_x0, sb_x0], [sb_y0 - 70, sb_y0 + 70], color="#0f172a", lw=0.8, zorder=8)
-    ax1.plot([sb_x0 + 1000.0, sb_x0 + 1000.0], [sb_y0 - 70, sb_y0 + 70], color="#0f172a", lw=0.8, zorder=8)
-    ax1.text(sb_x0 + 500.0, sb_y0 + 105.0, "1 km", fontsize=5.5, fontweight="bold", ha="center", va="bottom", color="#0f172a")
+    ax1.plot([sb_x0, sb_x0 + 1000.0], [sb_y0, sb_y0], color="#0f172a", lw=1.15, zorder=8)
+    ax1.plot([sb_x0, sb_x0], [sb_y0 - 70, sb_y0 + 70], color="#0f172a", lw=0.75, zorder=8)
+    ax1.plot([sb_x0 + 1000.0, sb_x0 + 1000.0], [sb_y0 - 70, sb_y0 + 70], color="#0f172a", lw=0.75, zorder=8)
+    ax1.text(sb_x0 + 500.0, sb_y0 + 105.0, "1 km", fontsize=4.8, fontweight="bold", ha="center", va="bottom", color="#0f172a")
 
     # Compact legend in lower-left above scale bar
-    ax1.plot([], [], color="#0f4c81", lw=1.5, label="MEX-281")
-    ax1.scatter([], [], s=11, c="#0d9488", label="2-phase (1–9)")
-    ax1.scatter([], [], s=14, marker="D", c="#d97706", label="3-phase (10)")
+    ax1.plot([], [], color="#0f4c81", lw=1.4, label="MEX-281")
+    ax1.scatter([], [], s=10, c="#0d9488", label="2-phase (1–9)")
+    ax1.scatter([], [], s=13, marker="D", c="#d97706", label="3-phase (10)")
     ax1.legend(
         loc="lower left",
         bbox_to_anchor=(0.008, 0.162),
         frameon=True,
         framealpha=0.95,
-        fontsize=5.0,
-        borderpad=0.25,
+        fontsize=4.4,
+        borderpad=0.26,
         handlelength=1.1,
         labelspacing=0.22,
         handletextpad=0.35,
@@ -325,20 +325,20 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
     # Bottom 2-line KPI box inside Card 1 with generous internal padding
     card1.add_patch(
         FancyBboxPatch(
-            (0.036, 0.026),
-            0.928,
-            0.158,
+            (0.042, 0.028),
+            0.916,
+            0.154,
             boxstyle="round,pad=0.0,rounding_size=0.02",
             facecolor="#e0f2fe",
             edgecolor="#7dd3fc",
-            linewidth=0.68,
+            linewidth=0.65,
         )
     )
     card1.text(
         0.5,
-        0.132,
+        0.130,
         "6.18 km | 10 Signals (GEH < 1.25)",
-        fontsize=5.15,
+        fontsize=4.5,
         fontweight="bold",
         color="#0c4a6e",
         ha="center",
@@ -348,7 +348,7 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
         0.5,
         0.068,
         "NEMA TS2 / 170 / 2070 | 0 Sensors",
-        fontsize=5.15,
+        fontsize=4.5,
         fontweight="bold",
         color="#0369a1",
         ha="center",
@@ -356,22 +356,22 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
     )
 
     # =========================================================================
-    # PANEL 2: Clean 3-Box Conceptual Flowchart (Generous Padding)
+    # PANEL 2: Clean 3-Box Conceptual Flowchart (Airy Padding)
     # =========================================================================
     def draw_stage(ax: plt.Axes, y_bot: float, h: float, fc: str, ec: str, title_col: str, title: str, subtitle: str) -> None:
         ax.add_patch(
             FancyBboxPatch(
-                (0.055, y_bot),
-                0.890,
+                (0.065, y_bot),
+                0.870,
                 h,
-                boxstyle="round,pad=0.0,rounding_size=0.034",
+                boxstyle="round,pad=0.0,rounding_size=0.036",
                 facecolor=fc,
                 edgecolor=ec,
-                linewidth=1.0,
+                linewidth=0.95,
             )
         )
-        ax.text(0.5, y_bot + h * 0.65, title, fontsize=4.85, fontweight="bold", color=title_col, ha="center", va="center")
-        ax.text(0.5, y_bot + h * 0.28, subtitle, fontsize=4.6, color="#1e293b", ha="center", va="center")
+        ax.text(0.5, y_bot + h * 0.65, title, fontsize=4.3, fontweight="bold", color=title_col, ha="center", va="center")
+        ax.text(0.5, y_bot + h * 0.28, subtitle, fontsize=4.05, color="#1e293b", ha="center", va="center")
 
     draw_stage(
         card2,
@@ -430,30 +430,30 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
 
     for rect in b1:
         w = rect.get_width()
-        ax3.text(w + 2.4, rect.get_y() + rect.get_height() / 2, f"-{w:.1f}%", va="center", ha="left", fontsize=5.35, fontweight="bold", color="#1e3a8a")
+        ax3.text(w + 2.6, rect.get_y() + rect.get_height() / 2, f"-{w:.1f}%", va="center", ha="left", fontsize=4.7, fontweight="bold", color="#1e3a8a")
     for rect in b2:
         w = rect.get_width()
-        ax3.text(w + 2.4, rect.get_y() + rect.get_height() / 2, f"-{w:.1f}%", va="center", ha="left", fontsize=5.35, fontweight="bold", color="#115e59")
+        ax3.text(w + 2.6, rect.get_y() + rect.get_height() / 2, f"-{w:.1f}%", va="center", ha="left", fontsize=4.7, fontweight="bold", color="#115e59")
 
     ax3.set_yticks(y_idx)
-    ax3.set_yticklabels([str(m["label"]) for m in metrics], fontsize=5.35, fontweight="bold", color="#0f172a")
+    ax3.set_yticklabels([str(m["label"]) for m in metrics], fontsize=4.7, fontweight="bold", color="#0f172a")
     ax3.set_xlim(0, 84)
     ax3.set_xticks([0, 20, 40, 60])
     ax3.set_ylim(-0.56, len(metrics) - 0.44)
-    ax3.set_xlabel("Reduction vs. Field (%)", fontsize=5.45, fontweight="bold", color="#1e293b", labelpad=2.0)
-    ax3.xaxis.grid(True, alpha=0.25, linestyle="--", linewidth=0.48)
+    ax3.set_xlabel("Reduction vs. Field (%)", fontsize=4.8, fontweight="bold", color="#1e293b", labelpad=2.0)
+    ax3.xaxis.grid(True, alpha=0.25, linestyle="--", linewidth=0.45)
     ax3.set_axisbelow(True)
     ax3.spines["top"].set_visible(False)
     ax3.spines["right"].set_visible(False)
-    ax3.tick_params(axis="x", labelsize=5.3, pad=1.8)
-    ax3.tick_params(axis="y", pad=2.5)
+    ax3.tick_params(axis="x", labelsize=4.65, pad=1.8)
+    ax3.tick_params(axis="y", pad=2.8)
 
     ax3.legend(
         loc="lower center",
         bbox_to_anchor=(0.38, 1.04),
         ncol=2,
         frameon=False,
-        fontsize=5.5,
+        fontsize=4.85,
         columnspacing=1.1,
         handlelength=1.1,
         handletextpad=0.35,
@@ -462,22 +462,22 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
     # Single prominent, generous-padding green highlight strip inside Card 3
     card3.add_patch(
         FancyBboxPatch(
-            (0.036, 0.026),
-            0.928,
-            0.158,
+            (0.042, 0.028),
+            0.916,
+            0.154,
             boxstyle="round,pad=0.0,rounding_size=0.02",
             facecolor="#dcfce7",
             edgecolor="#22c55e",
-            linewidth=0.72,
+            linewidth=0.7,
         )
     )
     max_col = int(round(stats["max_base_col"]))
     peak_trips = stats["high_comp_pct"]
     card3.text(
         0.5,
-        0.132,
+        0.130,
         f"0 collisions in 1.0x–1.2x (up to {max_col} in baselines)",
-        fontsize=4.2,
+        fontsize=3.75,
         fontweight="bold",
         color="#14532d",
         ha="center",
@@ -487,7 +487,7 @@ def build_graphical_abstract(repo_root: Path = REPO_ROOT, dpi: int = 600) -> dic
         0.5,
         0.068,
         f"+{peak_trips:.1f}% peak trips  |  K = 30 seeds",
-        fontsize=5.15,
+        fontsize=4.55,
         fontweight="bold",
         color="#166534",
         ha="center",
