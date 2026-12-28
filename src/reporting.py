@@ -1174,7 +1174,7 @@ def generate_all_trc_outputs(
                 tables_dir / "table_high_trc.tex",
                 caption=(
                     f"High-demand congestion regime evaluation ($K={k_n}$ independent seeds, $1.2\\times$ demand, "
-                    r"$8\%$ heavy vehicles, ballistic Krau\ss) with effective throughput (\texttt{Completed} $= N_{\text{ins}} - N_{\text{run,end}}$) on MEX-281."
+                    r"$8\%$ heavy vehicles, ballistic Krau\ss) with effective throughput (\texttt{Completed} $= N_{\text{ins,total}} - N_{\text{run,end}}$) on MEX-281."
                 ),
                 label="tab:mex281_high",
                 columns=high_cols,
