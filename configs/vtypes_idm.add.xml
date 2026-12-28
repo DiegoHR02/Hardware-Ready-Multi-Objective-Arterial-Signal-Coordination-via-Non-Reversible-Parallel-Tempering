@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  MEX-281 Corridor Benchmark — Out-of-Sample Robustness Vehicle Types (IDM)
+  Used strictly for out-of-sample robustness verification under ballistic integration
+  comparing signal plans optimized under Krauss against IDM car-following dynamics.
+-->
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <vType id="ligero"
+           vClass="passenger"
+           carFollowModel="IDM"
+           accel="2.6"
+           decel="4.5"
+           delta="4.0"
+           tau="1.0"
+           stepping="0.25"
+           length="4.8"
+           minGap="2.5"
+           maxSpeed="15.25"
+           emissionClass="HBEFA3/PC_G_EU4"
+           color="0.20,0.60,0.90"/>
+
+    <vType id="pesado"
+           vClass="truck"
+           carFollowModel="IDM"
+           accel="1.3"
+           decel="3.5"
+           delta="4.0"
+           tau="1.5"
+           stepping="0.25"
+           length="11.5"
+           minGap="3.0"
+           maxSpeed="14.33"
+           emissionClass="HBEFA3/HDV"
+           color="0.90,0.35,0.15"/>
+</additional>

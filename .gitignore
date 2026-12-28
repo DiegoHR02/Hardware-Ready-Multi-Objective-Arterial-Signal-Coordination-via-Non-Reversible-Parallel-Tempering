@@ -1,0 +1,27 @@
+# Virtual environments & caches
+.venv/
+.venv_wsl/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+uv.lock
+
+# Temporary & log artifacts
+*.tmp
+*.log
+results/logs/
+results/audit_*.txt
+
+# Large regeneratable demand files (regenerated via scripts/01_build_and_calibrate.py)
+data/demand/
+data/network/canek_raw.net.xml
+
+# Heavy intermediate MCMC checkpoints, FCD archives, and historical pilot backups
+results/checkpoints/
+results/fcd/
+results/archive_*/
+results/*.parquet
+results/*.csv.gz
+results/pt_deo_smoke_summary.json
+results/pt_deo_pareto_manifest_pilotv3.bak.json

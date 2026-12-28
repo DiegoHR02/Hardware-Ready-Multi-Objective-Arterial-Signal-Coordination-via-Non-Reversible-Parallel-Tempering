@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.2pt}
+\caption{Heavy-vehicle fleet sensitivity ($K=30$ independent seeds, $1.0\times$ demand, $15\%$ heavy vehicles, ballistic Krau\ss) on MEX-281.}
+\label{tab:mex281_hv15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Controller & $D_{\text{net}}$ (s) & $\text{CO}_2$ (kg) & $\text{CO}_{2,\text{cross}}$ (kg) & Stops & $\text{TTC}<1.5\text{ s}$ & MBRF & Col. \\
+\midrule
+Field & 547,529 [89,558]$^{\dagger\dagger\dagger}$ & 5,711.1 [274.3]$^{\dagger\dagger\dagger}$ & 716.0 [134.6]$^{\dagger\dagger\dagger}$ & 15,609 [2,204]$^{\dagger\dagger\dagger}$ & 3,864 [331]$^{\dagger\dagger}$ & 15.50 [0.64]$^{\dagger\dagger\dagger}$ & 19 \\
+Webster-Iso & 500,092 [93,144] (-8.7\%)$^{***\dagger\dagger\dagger}$ & 5,559.2 [275.7] (-2.7\%)$^{***\dagger\dagger\dagger}$ & 884.5 [106.1] (+23.5\%)$^{***\dagger\dagger\dagger}$ & 14,374 [3,592] (-7.9\%)$^{**\dagger\dagger\dagger}$ & 3,916 [472] (+1.3\%)$^{**\dagger\dagger\dagger}$ & 16.10 [1.11] (+3.9\%)$^{***\dagger\dagger\dagger}$ & 27 \\
+Webster-Coord & 442,371 [72,530] (-19.2\%)$^{***}$ & 5,344.2 [173.4] (-6.4\%)$^{***}$ & 776.2 [115.4] (+8.4\%)$^{***}$ & 12,195 [2,913] (-21.9\%)$^{***}$ & 3,643 [440] (-5.7\%)$^{**}$ & 16.73 [0.86] (+8.0\%)$^{***}$ & 12 \\
+Actuated & 686,604 [348,221] (+25.4\%)$^{***\dagger\dagger\dagger}$ & 5,992.0 [860.8] (+4.9\%)$^{*\dagger\dagger\dagger}$ & 944.5 [192.7] (+31.9\%)$^{***\dagger\dagger\dagger}$ & 14,664 [6,608] (-6.1\%)$^{\dagger\dagger\dagger}$ & 3,431 [496] (-11.2\%)$^{**\dagger}$ & 14.53 [2.80] (-6.3\%)$^{***\dagger\dagger\dagger}$ & 50 \\
+Max-Pressure & 578,735 [135,298] (+5.7\%)$^{**\dagger\dagger\dagger}$ & 5,707.9 [445.8] (-0.1\%)$^{\dagger\dagger\dagger}$ & 1,094.3 [158.5] (+52.8\%)$^{***\dagger\dagger\dagger}$ & 12,910 [3,412] (-17.3\%)$^{***}$ & 3,174 [368] (-17.9\%)$^{***\dagger\dagger\dagger}$ & 15.20 [1.00] (-2.0\%)$^{\dagger\dagger\dagger}$ & 67 \\
+\midrule
+PT-DEO (D100) & 399,879 [70,873] (-27.0\%)$^{***\dagger\dagger\dagger}$ & 5,245.4 [298.9] (-8.2\%)$^{***\dagger\dagger}$ & 570.7 [42.3] (-20.3\%)$^{***\dagger\dagger\dagger}$ & 10,264 [3,680] (-34.2\%)$^{***\dagger\dagger\dagger}$ & 3,199 [536] (-17.2\%)$^{***\dagger\dagger\dagger}$ & 17.12 [0.73] (+10.5\%)$^{***\dagger\dagger\dagger}$ & 4 \\
+PT-DEO (D75/E25) & 398,028 [119,176] (-27.3\%)$^{***\dagger\dagger\dagger}$ & 5,208.9 [386.5] (-8.8\%)$^{***\dagger\dagger}$ & \textbf{503.6} [80.2] (-29.7\%)$^{***\dagger\dagger\dagger}$ & 10,757 [4,313] (-31.1\%)$^{***\dagger\dagger\dagger}$ & 3,318 [688] (-14.1\%)$^{***\dagger\dagger\dagger}$ & 17.10 [1.38] (+10.3\%)$^{***\dagger\dagger\dagger}$ & 10 \\
+PT-DEO (D50/E50) & 389,220 [94,949] (-28.9\%)$^{***\dagger\dagger\dagger}$ & 5,167.2 [335.9] (-9.5\%)$^{***\dagger\dagger\dagger}$ & 516.2 [29.7] (-27.9\%)$^{***\dagger\dagger\dagger}$ & 10,691 [2,735] (-31.5\%)$^{***\dagger\dagger\dagger}$ & 3,428 [584] (-11.3\%)$^{**\dagger}$ & 17.30 [1.11] (+11.6\%)$^{***\dagger\dagger\dagger}$ & 1 \\
+PT-DEO (D25/E75) & 377,111 [61,589] (-31.1\%)$^{***\dagger\dagger\dagger}$ & 5,121.7 [203.4] (-10.3\%)$^{***\dagger\dagger\dagger}$ & 582.6 [41.5] (-18.6\%)$^{***\dagger\dagger\dagger}$ & 10,004 [2,454] (-35.9\%)$^{***\dagger\dagger\dagger}$ & 3,184 [294] (-17.6\%)$^{***\dagger\dagger\dagger}$ & 17.36 [0.43] (+12.0\%)$^{***\dagger\dagger\dagger}$ & 4 \\
+PT-DEO (E100) & 379,129 [48,504] (-30.8\%)$^{***\dagger\dagger\dagger}$ & 5,143.0 [239.8] (-9.9\%)$^{***\dagger\dagger\dagger}$ & 514.0 [33.0] (-28.2\%)$^{***\dagger\dagger\dagger}$ & 9,266 [2,198] (-40.6\%)$^{***\dagger\dagger\dagger}$ & 3,318 [338] (-14.1\%)$^{***\dagger\dagger\dagger}$ & 17.45 [0.87] (+12.6\%)$^{***\dagger\dagger\dagger}$ & 2 \\
+PT-DEO (D40/E40/W20) & \textbf{366,258} [64,184] (-33.1\%)$^{***\dagger\dagger\dagger}$ & \textbf{5,069.5} [284.0] (-11.2\%)$^{***\dagger\dagger\dagger}$ & 546.1 [24.0] (-23.7\%)$^{***\dagger\dagger\dagger}$ & \textbf{8,830} [3,131] (-43.4\%)$^{***\dagger\dagger\dagger}$ & \textbf{2,694} [425] (-30.3\%)$^{***\dagger\dagger\dagger}$ & \textbf{17.72} [0.74] (+14.3\%)$^{***\dagger\dagger\dagger}$ & \textbf{0} \\
+\midrule
+\textit{Friedman $p$} & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+Values report median [IQR] across $K=30$ paired CRN test seeds (percentage relative to \texttt{Field}; bold marks column best; \texttt{Col.} reports total collisions summed over all $K$ seeds). Two-sided paired Wilcoxon signed-rank tests with Holm--Bonferroni correction (the sign of percentage changes relative to \texttt{Field} or direct median comparison indicates improvement versus degradation): $^{*}, ^{**}, ^{***}$ denote $p_{\text{adj}}<0.05, 0.01, 0.001$ vs.\ \texttt{Field}; $^{\dagger}, ^{\dagger\dagger}, ^{\dagger\dagger\dagger}$ denote $p_{\text{adj}}<0.05, 0.01, 0.001$ vs.\ \texttt{Webster-Coord}.
+\end{minipage}
+\end{table*}

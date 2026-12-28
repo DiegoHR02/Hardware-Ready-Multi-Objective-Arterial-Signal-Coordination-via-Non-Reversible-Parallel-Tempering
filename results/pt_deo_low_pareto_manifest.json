@@ -1,0 +1,20 @@
+{
+  "pareto_D050_E050": {
+    "regime": "low",
+    "weights": {
+      "name": "pareto_D050_E050",
+      "w_D": 0.5,
+      "w_E": 0.5,
+      "w_W": 0.0
+    },
+    "best_energy": 0.7298100832743495,
+    "best_single_seed_energy": 0.7349881590075431,
+    "best_robust_train_energy": 0.7298100832743495,
+    "robust_total_teleports": 0,
+    "robust_total_collisions": 0,
+    "best_cycle_s": 70,
+    "plan_xml": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/plans/pt_deo_low_pareto_D050_E050.add.xml",
+    "summary_json": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/pt_deo_low_pareto_D050_E050_summary.json",
+    "converged": false
+  }
+}

@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\caption{Compiled 1-second deterministic NEMA TS2 signal timing plans (cycle $C^{*}$, offsets $\hat{\phi}_i$, and effective greens $\hat{g}_{i,p}$) for the four primary PT-DEO winners across MEX-281 ($N=10$, West-to-East).}
+\label{tab:mex281_nema_plans}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+ &  &  & \multicolumn{2}{c}{PT-DEO (E100) ($C^*=69$\,s)} & \multicolumn{2}{c}{PT-DEO (D40/E40/W20) ($C^*=72$\,s)} & \multicolumn{2}{c}{PT-DEO (D50/E50, low) ($C^*=70$\,s)} & \multicolumn{2}{c}{PT-DEO (D50/E50, high) ($C^*=74$\,s)} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11}
+Node & $P_i$ & $L_i$ (s) & $\hat{\phi}_i$ (s) & Greens $\hat{g}_{i,p}$ (s) & $\hat{\phi}_i$ (s) & Greens $\hat{g}_{i,p}$ (s) & $\hat{\phi}_i$ (s) & Greens $\hat{g}_{i,p}$ (s) & $\hat{\phi}_i$ (s) & Greens $\hat{g}_{i,p}$ (s) \\
+\midrule
+TLS 1 & 2 & 8 & 0 & 47/14 & 0 & 52/12 & 0 & 41/21 & 0 & 38/28 \\
+TLS 2 & 2 & 8 & 0 & 49/12 & 4 & 52/12 & 66 & 49/13 & 73 & 46/20 \\
+TLS 3 & 2 & 8 & 21 & 50/11 & 31 & 56/8 & 30 & 35/27 & 19 & 54/12 \\
+TLS 4 & 2 & 8 & 60 & 45/16 & 1 & 46/18 & 58 & 54/8 & 53 & 47/19 \\
+TLS 5 & 2 & 8 & 37 & 46/15 & 44 & 55/9 & 33 & 33/29 & 57 & 58/8 \\
+TLS 6 & 2 & 8 & 46 & 54/7 & 70 & 44/20 & 56 & 53/9 & 63 & 46/20 \\
+TLS 7 & 2 & 8 & 29 & 45/16 & 28 & 46/18 & 20 & 55/7 & 12 & 51/15 \\
+TLS 8 & 2 & 8 & 61 & 47/14 & 63 & 45/19 & 62 & 43/19 & 10 & 46/20 \\
+TLS 9 & 2 & 8 & 2 & 52/9 & 43 & 46/18 & 28 & 51/11 & 10 & 53/13 \\
+TLS 10 & 3 & 12 & 27 & 15/28/14 & 51 & 9/44/7 & 31 & 9/39/10 & 60 & 9/44/9 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+Each phase includes fixed clearance ($\tau_{\text{clear}}=4$\,s: 3\,s yellow + 1\,s all-red), so $\sum_p \hat{g}_{i,p} + L_i \equiv C^{*}$ holds exactly at every intersection. TLS 1 enforces gauge fixing $\hat{\phi}_1 \equiv 0$. TLS 1--9 are two-phase (arterial / cross); TLS 10 is three-phase (secondary / arterial / secondary).
+\end{minipage}
+\end{table*}

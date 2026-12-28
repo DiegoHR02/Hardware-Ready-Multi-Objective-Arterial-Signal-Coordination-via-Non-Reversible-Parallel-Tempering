@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or the MEX-281 benchmark in your research, please cite the accompanying manuscript."
+title: "Hardware-Ready Multi-Objective Arterial Signal Coordination via Non-Reversible Parallel Tempering on a Conservative Configuration Manifold"
+type: software
+authors:
+  - family-names: "Herrera Rivera"
+    given-names: "Diego"
+    orcid: "https://orcid.org/0009-0007-3647-2471"
+    email: "diegohriverae@gmail.com"
+    affiliation: "Facultad de Medicina, Universidad Autónoma de Yucatán, Av. Itzáes #498, Centro, 97000 Mérida, Yucatán, Mexico"
+  - family-names: "Lora Koo"
+    given-names: "Sofía Guadalupe"
+    affiliation: "Facultad de Contaduría y Administración, Universidad Autónoma de Yucatán, Campus de Ciencias Sociales, Gran San Pedro Cholul, 97305 Mérida, Yucatán, Mexico"
+repository-code: "https://github.com/DiegoHR02/Hardware-Ready-Multi-Objective-Arterial-Signal-Coordination-via-Non-Reversible-Parallel-Tempering"
+license: MIT
+date-released: 2026-12-27
+keywords:
+  - traffic-signal-control
+  - parallel-tempering
+  - sumo
+  - multi-objective-optimization
+  - vehicular-emissions
+  - intelligent-transportation-systems
+  - reproducible-research
+preferred-citation:
+  type: article
+  title: "Hardware-Ready Multi-Objective Arterial Signal Coordination via Non-Reversible Parallel Tempering on a Conservative Configuration Manifold"
+  authors:
+    - family-names: "Herrera Rivera"
+      given-names: "Diego"
+      orcid: "https://orcid.org/0009-0007-3647-2471"
+      affiliation: "Facultad de Medicina, Universidad Autónoma de Yucatán"
+    - family-names: "Lora Koo"
+      given-names: "Sofía Guadalupe"
+      affiliation: "Facultad de Contaduría y Administración, Universidad Autónoma de Yucatán"
+  journal: "Transportation Research Part C: Emerging Technologies"
+  year: 2026
+  status: submitted

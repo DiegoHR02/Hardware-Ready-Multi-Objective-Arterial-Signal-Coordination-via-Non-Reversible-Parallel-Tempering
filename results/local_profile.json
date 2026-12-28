@@ -1,0 +1,103 @@
+{
+  "cpu_count": 22,
+  "determinism_passed": true,
+  "shm_clean_passed": true,
+  "field_seed0_metrics": {
+    "seed": 101,
+    "time_loss_net_s": 474457.11999999994,
+    "time_loss_main_s": 387760.5999999999,
+    "time_loss_cross_s": 86696.52,
+    "co2_net_kg": 4498.744295570001,
+    "co2_main_kg": 4015.5237118600003,
+    "co2_cross_kg": 483.22058370999997,
+    "fuel_net_kg": 1428.80480229,
+    "fuel_main_kg": 1275.30762553,
+    "fuel_cross_kg": 153.49717676,
+    "waiting_net_s": 207359.47,
+    "waiting_main_s": 141952.47,
+    "waiting_cross_s": 65407.0,
+    "speed_net_mps": 9.91066194120536,
+    "speed_main_mps": 10.402610758732608,
+    "speed_cross_mps": 5.93435778187136,
+    "delta_teleports": 2,
+    "delta_collisions": 0,
+    "delta_inserted": 3532,
+    "inserted_total": 4397,
+    "running_end": 410,
+    "waiting_end": 1,
+    "wall_time_s": 8.674215056999856
+  },
+  "single_eval_wall_s": {
+    "mean": 12.5475,
+    "std": 0.8394,
+    "trials": [
+      13.1325,
+      12.9243,
+      11.5857
+    ]
+  },
+  "parallel_scaling": [
+    {
+      "n_workers": 1,
+      "batch_size": 4,
+      "batch_wall_s": 39.044,
+      "eff_s_per_sim": 9.761,
+      "throughput_sims_per_s": 0.102,
+      "speedup": 1.0,
+      "efficiency_pct": 100.0
+    },
+    {
+      "n_workers": 2,
+      "batch_size": 16,
+      "batch_wall_s": 76.137,
+      "eff_s_per_sim": 4.759,
+      "throughput_sims_per_s": 0.21,
+      "speedup": 2.05,
+      "efficiency_pct": 102.6
+    },
+    {
+      "n_workers": 4,
+      "batch_size": 16,
+      "batch_wall_s": 40.244,
+      "eff_s_per_sim": 2.515,
+      "throughput_sims_per_s": 0.398,
+      "speedup": 3.88,
+      "efficiency_pct": 97.0
+    },
+    {
+      "n_workers": 8,
+      "batch_size": 16,
+      "batch_wall_s": 29.52,
+      "eff_s_per_sim": 1.845,
+      "throughput_sims_per_s": 0.542,
+      "speedup": 5.29,
+      "efficiency_pct": 66.1
+    },
+    {
+      "n_workers": 12,
+      "batch_size": 16,
+      "batch_wall_s": 27.699,
+      "eff_s_per_sim": 1.731,
+      "throughput_sims_per_s": 0.578,
+      "speedup": 5.64,
+      "efficiency_pct": 47.0
+    },
+    {
+      "n_workers": 16,
+      "batch_size": 16,
+      "batch_wall_s": 24.64,
+      "eff_s_per_sim": 1.54,
+      "throughput_sims_per_s": 0.649,
+      "speedup": 6.34,
+      "efficiency_pct": 39.6
+    }
+  ],
+  "recommendations": {
+    "n_workers": 16,
+    "n_replicas_M": 8,
+    "R_opt": 1,
+    "peak_throughput_sims_per_s": 0.649,
+    "est_min_per_chain_R1": 82.18,
+    "est_min_per_chain_R3": 246.53
+  }
+}

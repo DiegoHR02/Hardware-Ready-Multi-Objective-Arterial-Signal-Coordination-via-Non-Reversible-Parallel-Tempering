@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Non-reversible PT-DEO thermodynamic sampling diagnostics across all 8 optimization runs ($M=6$, $C_{\text{ind}}=2$, 150 burn-in + 450 frozen stationary sweeps, $K_{\text{swap}}=1$).}
+\label{tab:mex281_pt_deo_diagnostics}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Regime & Weights & $[\beta_{\min},\beta_{\max}]$ & $C^{*}$ (s) & $\hat{R}_H$ & $\hat{R}_H[100:]$ & Bulk-ESS & $\bar{\Lambda}$ & Round-Trips & Cold Acc. \\
+\midrule
+Low (0.7x) & D50/E50 & $[5.0,\,95.0]$ & 70 & \textbf{1.032} & \textbf{1.035} & 31.0 & 2.61 & 11 (8+3) & 43.3\% \\
+\midrule
+Base (1.0x) & D100 & $[2.5,\,45.0]$ & 80 & 1.096 & \textbf{1.035} & 21.6 & 2.57 & 5 (5+0) & 23.7\% \\
+Base (1.0x) & D75/E25 & $[5.0,\,95.0]$ & 64 & 1.266 & 1.240 & 5.6 & 2.54 & 11 (8+3) & 20.4\% \\
+Base (1.0x) & D50/E50 & $[5.0,\,95.0]$ & 68 & 1.133 & \textbf{1.039} & 11.2 & 2.29 & 14 (5+9) & 24.4\% \\
+Base (1.0x) & D25/E75 & $[4.0,\,80.0]$ & 73 & 1.261 & 1.278 & 5.9 & 2.38 & 10 (0+10) & 36.1\% \\
+Base (1.0x) & E100 & $[5.0,\,95.0]$ & 69 & 1.121 & 1.056 & 13.0 & 2.14 & 21 (17+4) & 45.9\% \\
+Base (1.0x) & D40/E40/W20 & $[3.0,\,55.0]$ & 72 & 1.155 & 1.162 & 9.6 & 2.33 & 14 (6+8) & 34.9\% \\
+\midrule
+High (1.2x) & D50/E50 & $[5.0,\,95.0]$ & 74 & 1.604 & 1.627 & 3.4 & 2.08 & 19 (10+9) & 47.0\% \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+$\hat{R}_H$ and Bulk-ESS are computed over all 450 frozen post-burn-in cold samples per chain; $\hat{R}_H[100:]$ discards the first 100 post-freeze sweeps to assess late-stage basin stability (bold denotes $<1.05$). $\bar{\Lambda}$ is the chain-averaged Syed et al.\ (2022) global communication barrier; Round-Trips reports total (Chain 0 + Chain 1); Cold Acc.\ is the mean frozen intra-replica Metropolis--Hastings acceptance rate at $\beta_{\max}$.
+\end{minipage}
+\end{table*}

@@ -1,0 +1,110 @@
+{
+  "pareto_D050_E050": {
+    "regime": "base",
+    "weights": {
+      "name": "pareto_D050_E050",
+      "w_D": 0.5,
+      "w_E": 0.5,
+      "w_W": 0.0
+    },
+    "best_energy": 0.7622575120120509,
+    "best_single_seed_energy": 0.7711996743259717,
+    "best_robust_train_energy": 0.7622575120120509,
+    "robust_total_teleports": 0,
+    "robust_total_collisions": 0,
+    "best_cycle_s": 68,
+    "plan_xml": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/plans/pt_deo_pareto_D050_E050.add.xml",
+    "summary_json": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/pt_deo_pareto_D050_E050_summary.json",
+    "converged": false
+  },
+  "pareto_D100_E000": {
+    "regime": "base",
+    "weights": {
+      "name": "pareto_D100_E000",
+      "w_D": 1.0,
+      "w_E": 0.0,
+      "w_W": 0.0
+    },
+    "best_energy": 0.6501101496454386,
+    "best_single_seed_energy": 0.6434364267973937,
+    "best_robust_train_energy": 0.6501101496454386,
+    "robust_total_teleports": 0,
+    "robust_total_collisions": 0,
+    "best_cycle_s": 80,
+    "plan_xml": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/plans/pt_deo_pareto_D100_E000.add.xml",
+    "summary_json": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/pt_deo_pareto_D100_E000_summary.json",
+    "converged": false
+  },
+  "pareto_D075_E025": {
+    "regime": "base",
+    "weights": {
+      "name": "pareto_D075_E025",
+      "w_D": 0.75,
+      "w_E": 0.25,
+      "w_W": 0.0
+    },
+    "best_energy": 0.6924999595300733,
+    "best_single_seed_energy": 0.6976420027750523,
+    "best_robust_train_energy": 0.6924999595300733,
+    "robust_total_teleports": 0,
+    "robust_total_collisions": 0,
+    "best_cycle_s": 64,
+    "plan_xml": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/plans/pt_deo_pareto_D075_E025.add.xml",
+    "summary_json": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/pt_deo_pareto_D075_E025_summary.json",
+    "converged": false
+  },
+  "pareto_D000_E100": {
+    "regime": "base",
+    "weights": {
+      "name": "pareto_D000_E100",
+      "w_D": 0.0,
+      "w_E": 1.0,
+      "w_W": 0.0
+    },
+    "best_energy": 0.8772288206438473,
+    "best_single_seed_energy": 0.8873269886997969,
+    "best_robust_train_energy": 0.8772288206438473,
+    "robust_total_teleports": 0,
+    "robust_total_collisions": 0,
+    "best_cycle_s": 69,
+    "plan_xml": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/plans/pt_deo_pareto_D000_E100.add.xml",
+    "summary_json": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/pt_deo_pareto_D000_E100_summary.json",
+    "converged": false
+  },
+  "pareto_D025_E075": {
+    "regime": "base",
+    "weights": {
+      "name": "pareto_D025_E075",
+      "w_D": 0.25,
+      "w_E": 0.75,
+      "w_W": 0.0
+    },
+    "best_energy": 0.8215130680628591,
+    "best_single_seed_energy": 0.8331372985667119,
+    "best_robust_train_energy": 0.8215130680628591,
+    "robust_total_teleports": 0,
+    "robust_total_collisions": 0,
+    "best_cycle_s": 73,
+    "plan_xml": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/plans/pt_deo_pareto_D025_E075.add.xml",
+    "summary_json": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/pt_deo_pareto_D025_E075_summary.json",
+    "converged": false
+  },
+  "ablation_D040_E040_W020": {
+    "regime": "base",
+    "weights": {
+      "name": "ablation_D040_E040_W020",
+      "w_D": 0.4,
+      "w_E": 0.4,
+      "w_W": 0.2
+    },
+    "best_energy": 0.6997509042834159,
+    "best_single_seed_energy": 0.7156655380335174,
+    "best_robust_train_energy": 0.6997509042834159,
+    "robust_total_teleports": 0,
+    "robust_total_collisions": 0,
+    "best_cycle_s": 72,
+    "plan_xml": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/plans/pt_deo_ablation_D040_E040_W020.add.xml",
+    "summary_json": "/mnt/c/Users/Diego/Documents/Traffic/mex281_benchmark/results/pt_deo_ablation_D040_E040_W020_summary.json",
+    "converged": false
+  }
+}

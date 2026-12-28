@@ -1,0 +1,400 @@
+{
+  "num_intersections": 10,
+  "c_min_floor": 60,
+  "c_min_margin": 4,
+  "c_min": 60,
+  "c_max": 120,
+  "intersections": [
+    {
+      "tls_id": "8389698732",
+      "order_index": 0,
+      "x": 2455.99,
+      "y": 4084.0,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rrGGGg",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "rryyyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "GGGrrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyyrrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "cluster_7929086456_8393648589",
+      "order_index": 1,
+      "x": 3394.1,
+      "y": 3650.25,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "GgrrGG",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "yyrryy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "rrGGGr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "rryyyr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "6386558353",
+      "order_index": 2,
+      "x": 3754.18,
+      "y": 3482.21,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rrrGGgrrrGGg",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "rrryyyrrryyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "GGgrrrGGgrrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyyrrryyyrrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "4024805020",
+      "order_index": 3,
+      "x": 4232.64,
+      "y": 3257.52,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rrrGGgrrrGGg",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "rrryyyrrryyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "GGgrrrGGgrrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyyrrryyyrrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "cluster_349306092_8389528068",
+      "order_index": 4,
+      "x": 4747.03,
+      "y": 3016.71,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rrrGGgrrrGGg",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "rrryyyrrryyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "GGgrrrGGgrrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyyrrryyyrrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "303033715",
+      "order_index": 5,
+      "x": 5059.38,
+      "y": 2877.52,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rrrrGgGG",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "rrrryyyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "GGGGrrrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyyyrrrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "349308765",
+      "order_index": 6,
+      "x": 5683.73,
+      "y": 2531.09,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rrrGGgrrrGGg",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "rrryyyrrryyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "GGgrrrGGgrrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyyrrryyyrrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "349308693",
+      "order_index": 7,
+      "x": 5968.27,
+      "y": 2330.78,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rrrGGgrrrGGg",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "rrryyyrrryyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "GGgrrrGGgrrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyyrrryyyrrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "cluster_349308364_8404236592_8404236593",
+      "order_index": 8,
+      "x": 6243.26,
+      "y": 2143.17,
+      "num_phases": 2,
+      "lost_time": 8,
+      "min_green_sum": 14,
+      "min_feasible_cycle": 22,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rrrGGgrrrGGg",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "rrryyyrrryyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "GGgrrrGGgrrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyyrrryyyrrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        64,
+        18
+      ]
+    },
+    {
+      "tls_id": "joinedS_3918833705_3918833708",
+      "order_index": 9,
+      "x": 6544.505,
+      "y": 1917.21,
+      "num_phases": 3,
+      "lost_time": 12,
+      "min_green_sum": 20,
+      "min_feasible_cycle": 32,
+      "phases": [
+        {
+          "index": 0,
+          "green_state": "rGrrGGrr",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "ryrryyrr",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 1,
+          "green_state": "rGGGrGGG",
+          "g_min": 8,
+          "is_arterial": true,
+          "yellow_state": "ryyyryyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrr",
+          "all_red_duration": 1
+        },
+        {
+          "index": 2,
+          "green_state": "GGrrrGGG",
+          "g_min": 6,
+          "is_arterial": false,
+          "yellow_state": "yyrrryyy",
+          "yellow_duration": 3,
+          "all_red_state": "rrrrrrrr",
+          "all_red_duration": 1
+        }
+      ],
+      "default_cycle": 90,
+      "default_offset": 0,
+      "default_green_durations": [
+        11,
+        56,
+        11
+      ]
+    }
+  ]
+}

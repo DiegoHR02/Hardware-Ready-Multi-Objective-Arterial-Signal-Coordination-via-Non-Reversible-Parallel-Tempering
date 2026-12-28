@@ -1,0 +1,5 @@
+Non-reversible parallel tempering optimizes arterial timing on a compact manifold.
+Compiles directly to 1-s deterministic tables for legacy NEMA TS2/170/2070 units.
+Cuts delay 34.7% and CO2 11.5% on MEX-281 with zero collisions across 30 seeds.
+Dominates 15% truck, 1.2x peak (+9.1% trips), and ballistic IDM stress tests.
+Circular phase-locking reveals a shift from sloppy nodes to global corridor lock.

@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.2pt}
+\caption{Paired CRN evaluation ($K=30$ independent seeds, $1.0\times$ SICT base demand, $8\%$ heavy vehicles, ballistic Krau\ss) on MEX-281.}
+\label{tab:mex281_main_base}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Controller & $D_{\text{net}}$ (s) & $\text{CO}_2$ (kg) & $\text{CO}_{2,\text{cross}}$ (kg) & Stops & $\text{TTC}<1.5\text{ s}$ & MBRF \\
+\midrule
+Field & 445,621 [82,409]$^{\dagger\dagger\dagger}$ & 4,520.9 [342.7]$^{\dagger\dagger\dagger}$ & 508.1 [46.3]$^{\dagger\dagger\dagger}$ & 12,610 [2,368]$^{\dagger\dagger\dagger}$ & 3,852 [446]$^{\dagger\dagger\dagger}$ & 13.53 [0.58]$^{\dagger\dagger\dagger}$ \\
+Webster-Iso & 381,599 [75,763] (-14.4\%)$^{***\dagger\dagger\dagger}$ & 4,315.3 [288.6] (-4.5\%)$^{***\dagger\dagger\dagger}$ & 613.9 [107.3] (+20.8\%)$^{***\dagger\dagger\dagger}$ & 11,189 [2,456] (-11.3\%)$^{***\dagger\dagger\dagger}$ & 3,902 [406] (+1.3\%)$^{\dagger\dagger\dagger}$ & 14.12 [0.92] (+4.4\%)$^{***\dagger\dagger\dagger}$ \\
+Webster-Coord & 339,492 [68,364] (-23.8\%)$^{***}$ & 4,129.2 [297.3] (-8.7\%)$^{***}$ & 540.0 [70.2] (+6.3\%)$^{***}$ & 9,342 [2,381] (-25.9\%)$^{***}$ & 3,432 [378] (-10.9\%)$^{***}$ & 14.74 [0.89] (+8.9\%)$^{***}$ \\
+Actuated & 475,568 [179,156] (+6.7\%)$^{\dagger\dagger\dagger}$ & 4,528.0 [462.6] (+0.2\%)$^{\dagger\dagger\dagger}$ & 728.7 [121.9] (+43.4\%)$^{***\dagger\dagger\dagger}$ & 11,217 [3,502] (-11.1\%)$^{*\dagger\dagger\dagger}$ & 3,330 [552] (-13.5\%)$^{***\dagger}$ & 13.32 [1.73] (-1.6\%)$^{\dagger\dagger\dagger}$ \\
+Max-Pressure & 478,402 [102,766] (+7.4\%)$^{*\dagger\dagger\dagger}$ & 4,529.7 [368.3] (+0.2\%)$^{\dagger\dagger\dagger}$ & 930.8 [157.3] (+83.2\%)$^{***\dagger\dagger\dagger}$ & 10,968 [2,747] (-13.0\%)$^{***\dagger\dagger}$ & 3,164 [389] (-17.9\%)$^{***\dagger\dagger\dagger}$ & 13.47 [1.17] (-0.5\%)$^{\dagger\dagger\dagger}$ \\
+\midrule
+PT-DEO (D100) & 332,977 [52,842] (-25.3\%)$^{***}$ & 4,184.3 [275.8] (-7.4\%)$^{***}$ & 444.1 [30.6] (-12.6\%)$^{***\dagger\dagger\dagger}$ & 8,077 [2,351] (-36.0\%)$^{***\dagger\dagger\dagger}$ & 3,110 [536] (-19.2\%)$^{***\dagger\dagger\dagger}$ & 14.71 [0.71] (+8.7\%)$^{***}$ \\
+PT-DEO (D75/E25) & 304,434 [51,089] (-31.7\%)$^{***\dagger\dagger\dagger}$ & 4,113.1 [257.1] (-9.0\%)$^{***}$ & \textbf{393.1} [28.1] (-22.6\%)$^{***\dagger\dagger\dagger}$ & 8,416 [1,472] (-33.3\%)$^{***\dagger\dagger\dagger}$ & 3,032 [362] (-21.3\%)$^{***\dagger\dagger\dagger}$ & 15.03 [0.62] (+11.1\%)$^{***\dagger\dagger\dagger}$ \\
+PT-DEO (D50/E50) & 314,565 [50,001] (-29.4\%)$^{***\dagger\dagger\dagger}$ & 4,112.6 [271.3] (-9.0\%)$^{***}$ & 406.9 [24.2] (-19.9\%)$^{***\dagger\dagger\dagger}$ & 8,972 [1,330] (-28.9\%)$^{***\dagger}$ & 3,316 [351] (-13.9\%)$^{***\dagger\dagger}$ & 15.03 [0.55] (+11.1\%)$^{***\dagger\dagger\dagger}$ \\
+PT-DEO (D25/E75) & 306,449 [51,657] (-31.2\%)$^{***\dagger\dagger\dagger}$ & 4,097.9 [284.2] (-9.4\%)$^{***\dagger\dagger\dagger}$ & 456.4 [39.2] (-10.2\%)$^{***\dagger\dagger\dagger}$ & 7,588 [1,574] (-39.8\%)$^{***\dagger\dagger\dagger}$ & 2,916 [369] (-24.3\%)$^{***\dagger\dagger\dagger}$ & 15.06 [0.64] (+11.3\%)$^{***\dagger\dagger\dagger}$ \\
+PT-DEO (E100) & \textbf{290,862} [41,102] (-34.7\%)$^{***\dagger\dagger\dagger}$ & \textbf{3,998.7} [225.4] (-11.5\%)$^{***\dagger\dagger\dagger}$ & 411.4 [24.2] (-19.0\%)$^{***\dagger\dagger\dagger}$ & 7,406 [1,713] (-41.3\%)$^{***\dagger\dagger\dagger}$ & 2,984 [430] (-22.5\%)$^{***\dagger\dagger\dagger}$ & \textbf{15.25} [0.65] (+12.7\%)$^{***\dagger\dagger\dagger}$ \\
+PT-DEO (D40/E40/W20) & 303,792 [53,528] (-31.8\%)$^{***\dagger\dagger\dagger}$ & 4,055.8 [256.9] (-10.3\%)$^{***\dagger\dagger\dagger}$ & 431.8 [33.2] (-15.0\%)$^{***\dagger\dagger\dagger}$ & \textbf{6,863} [1,678] (-45.6\%)$^{***\dagger\dagger\dagger}$ & \textbf{2,566} [390] (-33.4\%)$^{***\dagger\dagger\dagger}$ & 15.09 [0.69] (+11.5\%)$^{***\dagger\dagger\dagger}$ \\
+\midrule
+\textit{Friedman $p$} & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+Values report median [IQR] across $K=30$ paired CRN test seeds (percentage relative to \texttt{Field}; bold marks column best; all PT-DEO plans recorded zero teleports and zero collisions across all $K$ seeds). Two-sided paired Wilcoxon signed-rank tests with Holm--Bonferroni correction (the sign of percentage changes relative to \texttt{Field} or direct median comparison indicates improvement versus degradation): $^{*}, ^{**}, ^{***}$ denote $p_{\text{adj}}<0.05, 0.01, 0.001$ vs.\ \texttt{Field}; $^{\dagger}, ^{\dagger\dagger}, ^{\dagger\dagger\dagger}$ denote $p_{\text{adj}}<0.05, 0.01, 0.001$ vs.\ \texttt{Webster-Coord}.
+\end{minipage}
+\end{table*}

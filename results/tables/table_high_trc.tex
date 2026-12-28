@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.2pt}
+\caption{High-demand congestion regime evaluation ($K=30$ independent seeds, $1.2\times$ demand, $8\%$ heavy vehicles, ballistic Krau\ss) with effective throughput (\texttt{Completed} $= N_{\text{ins}} - N_{\text{run,end}}$) on MEX-281.}
+\label{tab:mex281_high}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Controller & $D_{\text{net}}$ (s) & $\text{CO}_2$ (kg) & $\text{CO}_{2,\text{cross}}$ (kg) & Stops & Completed & WaitEnd & Col. \\
+\midrule
+Field & 1,225,079 [586,246]$^{\dagger\dagger\dagger}$ & 6,634.4 [1,558.1]$^{\dagger\dagger\dagger}$ & 1,080.4 [177.6]$^{\dagger\dagger\dagger}$ & 33,988 [9,500]$^{\dagger\dagger\dagger}$ & 4,140 [259]$^{\dagger\dagger\dagger}$ & 270 [79]$^{\dagger\dagger\dagger}$ & 13 \\
+Webster-Iso & 1,763,537 [326,666] (+44.0\%)$^{***\dagger\dagger}$ & 7,786.5 [775.3] (+17.4\%)$^{***\dagger\dagger\dagger}$ & 1,428.8 [128.3] (+32.2\%)$^{***\dagger\dagger}$ & 43,284 [8,457] (+27.4\%)$^{***}$ & 3,882 [138] (-6.2\%)$^{***\dagger}$ & 324 [88]$^{***}$ & 25 \\
+Webster-Coord & 1,930,630 [323,815] (+57.6\%)$^{***}$ & 8,062.2 [853.2] (+21.5\%)$^{***}$ & 1,389.2 [106.6] (+28.6\%)$^{***}$ & 43,246 [9,392] (+27.2\%)$^{***}$ & 3,842 [112] (-7.2\%)$^{***}$ & 338 [98]$^{***}$ & 21 \\
+Actuated & 1,686,378 [442,935] (+37.7\%)$^{***\dagger\dagger}$ & 7,591.1 [1,064.2] (+14.4\%)$^{***\dagger\dagger}$ & 1,212.8 [120.8] (+12.3\%)$^{***\dagger\dagger\dagger}$ & 34,996 [8,224] (+3.0\%)$^{\dagger\dagger\dagger}$ & 3,874 [218] (-6.4\%)$^{***}$ & 340 [108]$^{***}$ & 16 \\
+Max-Pressure & 1,152,935 [371,209] (-5.9\%)$^{\dagger\dagger\dagger}$ & 6,434.3 [1,035.1] (-3.0\%)$^{\dagger\dagger\dagger}$ & 1,426.6 [142.0] (+32.0\%)$^{***}$ & 32,083 [8,964] (-5.6\%)$^{**\dagger\dagger\dagger}$ & 4,226 [109] (+2.1\%)$^{\dagger\dagger\dagger}$ & 391 [84]$^{***\dagger\dagger}$ & 39 \\
+\midrule
+PT-DEO (D50/E50, 1.0x-xfer) & 1,279,079 [897,510] (+4.4\%)$^{\dagger\dagger\dagger}$ & 6,722.6 [1,943.6] (+1.3\%)$^{\dagger\dagger\dagger}$ & 994.9 [304.5] (-7.9\%)$^{**\dagger\dagger\dagger}$ & 29,402 [12,629] (-13.5\%)$^{***\dagger\dagger\dagger}$ & 4,079 [452] (-1.5\%)$^{\dagger\dagger\dagger}$ & 286 [77]$^{\dagger\dagger}$ & 20 \\
+PT-DEO (E100, 1.0x-xfer) & 859,162 [756,906] (-29.9\%)$^{***\dagger\dagger\dagger}$ & 5,705.4 [1,872.1] (-14.0\%)$^{***\dagger\dagger\dagger}$ & 846.2 [357.9] (-21.7\%)$^{***\dagger\dagger\dagger}$ & 24,246 [12,574] (-28.7\%)$^{***\dagger\dagger\dagger}$ & 4,367 [526] (+5.5\%)$^{**\dagger\dagger\dagger}$ & \textbf{250} [104]$^{\dagger\dagger\dagger}$ & 13 \\
+PT-DEO (D50/E50, high) & \textbf{559,004} [56,237] (-54.4\%)$^{***\dagger\dagger\dagger}$ & \textbf{4,892.4} [219.0] (-26.3\%)$^{***\dagger\dagger\dagger}$ & \textbf{514.7} [32.7] (-52.4\%)$^{***\dagger\dagger\dagger}$ & \textbf{14,178} [984] (-58.3\%)$^{***\dagger\dagger\dagger}$ & \textbf{4,516} [99] (+9.1\%)$^{***\dagger\dagger\dagger}$ & 377 [90]$^{***\dagger}$ & \textbf{0} \\
+\midrule
+\textit{Friedman $p$} & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+Values report median [IQR] across $K=30$ paired CRN test seeds (percentage relative to \texttt{Field}; bold marks column best; \texttt{Col.} reports total collisions summed over all $K$ seeds). Two-sided paired Wilcoxon signed-rank tests with Holm--Bonferroni correction (the sign of percentage changes relative to \texttt{Field} or direct median comparison indicates improvement versus degradation): $^{*}, ^{**}, ^{***}$ denote $p_{\text{adj}}<0.05, 0.01, 0.001$ vs.\ \texttt{Field}; $^{\dagger}, ^{\dagger\dagger}, ^{\dagger\dagger\dagger}$ denote $p_{\text{adj}}<0.05, 0.01, 0.001$ vs.\ \texttt{Webster-Coord}.
+\end{minipage}
+\end{table*}

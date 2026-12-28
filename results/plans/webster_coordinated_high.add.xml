@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <tlLogic id="303033715" type="static" programID="webster_coord" offset="55">
+        <phase duration="63" state="rrrrGgGG" />
+        <phase duration="3" state="rrrryyyy" />
+        <phase duration="1" state="rrrrrrrr" />
+        <phase duration="8" state="GGGGrrrr" />
+        <phase duration="3" state="yyyyrrrr" />
+        <phase duration="1" state="rrrrrrrr" />
+    </tlLogic>
+    <tlLogic id="349308693" type="static" programID="webster_coord" offset="14">
+        <phase duration="62" state="rrrGGgrrrGGg" />
+        <phase duration="3" state="rrryyyrrryyy" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+        <phase duration="9" state="GGgrrrGGgrrr" />
+        <phase duration="3" state="yyyrrryyyrrr" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+    </tlLogic>
+    <tlLogic id="349308765" type="static" programID="webster_coord" offset="28">
+        <phase duration="63" state="rrrGGgrrrGGg" />
+        <phase duration="3" state="rrryyyrrryyy" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+        <phase duration="8" state="GGgrrrGGgrrr" />
+        <phase duration="3" state="yyyrrryyyrrr" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+    </tlLogic>
+    <tlLogic id="4024805020" type="static" programID="webster_coord" offset="12">
+        <phase duration="64" state="rrrGGgrrrGGg" />
+        <phase duration="3" state="rrryyyrrryyy" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+        <phase duration="7" state="GGgrrrGGgrrr" />
+        <phase duration="3" state="yyyrrryyyrrr" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+    </tlLogic>
+    <tlLogic id="6386558353" type="static" programID="webster_coord" offset="33">
+        <phase duration="63" state="rrrGGgrrrGGg" />
+        <phase duration="3" state="rrryyyrrryyy" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+        <phase duration="8" state="GGgrrrGGgrrr" />
+        <phase duration="3" state="yyyrrryyyrrr" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+    </tlLogic>
+    <tlLogic id="8389698732" type="static" programID="webster_coord" offset="39">
+        <phase duration="58" state="rrGGGg" />
+        <phase duration="3" state="rryyyy" />
+        <phase duration="1" state="rrrrrr" />
+        <phase duration="13" state="GGGrrr" />
+        <phase duration="3" state="yyyrrr" />
+        <phase duration="1" state="rrrrrr" />
+    </tlLogic>
+    <tlLogic id="cluster_349306092_8389528068" type="static" programID="webster_coord" offset="69">
+        <phase duration="63" state="rrrGGgrrrGGg" />
+        <phase duration="3" state="rrryyyrrryyy" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+        <phase duration="8" state="GGgrrrGGgrrr" />
+        <phase duration="3" state="yyyrrryyyrrr" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+    </tlLogic>
+    <tlLogic id="cluster_349308364_8404236592_8404236593" type="static" programID="webster_coord" offset="0">
+        <phase duration="57" state="rrrGGgrrrGGg" />
+        <phase duration="3" state="rrryyyrrryyy" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+        <phase duration="14" state="GGgrrrGGgrrr" />
+        <phase duration="3" state="yyyrrryyyrrr" />
+        <phase duration="1" state="rrrrrrrrrrrr" />
+    </tlLogic>
+    <tlLogic id="cluster_7929086456_8393648589" type="static" programID="webster_coord" offset="54">
+        <phase duration="57" state="GgrrGG" />
+        <phase duration="3" state="yyrryy" />
+        <phase duration="1" state="rrrrrr" />
+        <phase duration="14" state="rrGGGr" />
+        <phase duration="3" state="rryyyr" />
+        <phase duration="1" state="rrrrrr" />
+    </tlLogic>
+    <tlLogic id="joinedS_3918833705_3918833708" type="static" programID="webster_coord" offset="0">
+        <phase duration="10" state="rGrrGGrr" />
+        <phase duration="3" state="ryrryyrr" />
+        <phase duration="1" state="rrrrrrrr" />
+        <phase duration="48" state="rGGGrGGG" />
+        <phase duration="3" state="ryyyryyy" />
+        <phase duration="1" state="rrrrrrrr" />
+        <phase duration="10" state="GGrrrGGG" />
+        <phase duration="3" state="yyrrryyy" />
+        <phase duration="1" state="rrrrrrrr" />
+    </tlLogic>
+</additional>

@@ -1,0 +1,225 @@
+# =============================================================================
+# MEX-281 Corridor Benchmark Configuration (TR-C Research Repository)
+# =============================================================================
+# Case study: MEX-281 (Av. Jacinto Canek - Periferico - Ucu, Merida, Yucatan)
+# Frozen mathematical and simulation specification (Step 1)
+
+project:
+  name: mex281_benchmark
+  corridor_name: "MEX-281 (Av. Jacinto Canek – Periférico – Ucú, Mérida, Yucatán, México)"
+  length_km: 6.18
+  target_journal: "Transportation Research Part C: Emerging Technologies"
+
+# SICT Datos Viales anchor stations (lat, lon in WGS84)
+sict:
+  stations:
+    MEX-281-Canek-P1:
+      lat: 20.999650
+      lon: -89.679731
+      target_flow_veh_h: 886.5
+      direction: "wb"       # Westbound carriageway (0.4m from WB trunk body)
+    MEX-281-Canek-P2:
+      lat: 20.999625
+      lon: -89.679884
+      target_flow_veh_h: 886.5
+      direction: "eb"       # Eastbound carriageway (0.8m from EB trunk body)
+    MEX-281-Ucu:
+      lat: 21.027235
+      lon: -89.734149
+      target_flow_veh_h: 1773.0
+      direction: "bi"       # Bidirectional undivided cross-section (EB + WB)
+  base_flow_veh_h: 1773.0
+  heavy_share_base: 0.08
+  heavy_share_sensitivity: [0.08, 0.15]
+  geh_thresholds:
+    station_max: 5.0   # FHWA-HRT-04-040 per-station criterion
+    global_max: 4.0    # FHWA-HRT-04-040 global criterion
+
+# Network extraction and traffic light selection rules
+network:
+  raw_osm_file: "data/network/mex281_raw.osm"
+  raw_net_file: "data/network/canek_raw.net.xml"
+  net_file: "data/network/canek.net.xml"
+  tls_metadata_file: "data/network/tls_metadata.json"
+  edge_partitions_file: "data/network/edge_partitions.json"
+  corridor_buffer_m: 420.0
+  min_tls_separation_m: 25.0
+  cluster_spacing_m: 320.0
+  max_corridor_tls: 12
+  min_tls_eval_flow_veh_h: 50.0
+  netconvert_options:
+    - "--geometry.remove"
+    - "--roundabouts.guess"
+    - "--ramps.guess"
+    - "--junctions.join"
+    - "--junctions.join-dist"
+    - "25"
+    - "--tls.guess"
+    - "--tls.guess-signals"
+    - "--tls.join"
+    - "--tls.join-dist"
+    - "55"
+    - "--tls.default-type"
+    - "static"
+    - "--tls.left-green.time"
+    - "0"
+    - "--tls.yellow.time"
+    - "3"
+    - "--tls.allred.time"
+    - "1"
+    - "--no-turnarounds"
+    - "true"
+
+# Signal timing manifold Q and algebraic constraints
+signal_operator:
+  g_min_arterial_s: 8
+  g_min_secondary_s: 6
+  clearance_bounds_s: [3, 5]
+  c_min_floor_s: 60
+  c_min_margin_s: 4       # Delta_margen ensuring S_i(C) > 0 for all i
+  c_max_s: 120
+  program_id_opt: "opt"
+
+# Demand generation across [0, 4500] s
+demand:
+  regimes:
+    low: 0.7
+    base: 1.0
+    high: 1.2
+  horizon_s: 4500
+  cross_street_flow_per_tls_veh_h: 180.0   # Competitive cross-street demand per active TLS at 1.0x
+  vtypes_krauss: "configs/vtypes_krauss.add.xml"
+  vtypes_idm: "configs/vtypes_idm.add.xml"
+  emission_classes:
+    ligero: "HBEFA3/PC_G_EU4"
+    pesado: "HBEFA3/HDV"
+
+# SUMO microscopic simulation engine settings
+simulation:
+  min_sumo_version: "1.28.0"
+  horizon_s: 4500
+  warmup_s: 900           # T_w = 900s > 2 * t_ff (~824s), FHWA-HRT-04-040
+  eval_begin_s: 900
+  eval_end_s: 4500        # T_eval = 3600s stationary window
+  step_length_s: 1.0
+  ballistic: true
+  collision_action: "warn"
+  collision_check_junctions: true
+  time_to_teleport_opt_s: -1
+  time_to_teleport_eval_s: -1
+  shm_dir: "/dev/shm/mex281_benchmark"
+  mp_start_method: "spawn"
+
+# Strict CRN seed separation: S_train \cap S_test = \emptyset
+seeds:
+  calibration: [201, 202, 203, 204, 205]
+  train: [101, 102, 103]  # Use R_opt in {1, 3} based on 00_profile_local.py
+  test:
+    - 1001
+    - 1002
+    - 1003
+    - 1004
+    - 1005
+    - 1006
+    - 1007
+    - 1008
+    - 1009
+    - 1010
+    - 1011
+    - 1012
+    - 1013
+    - 1014
+    - 1015
+    - 1016
+    - 1017
+    - 1018
+    - 1019
+    - 1020
+    - 1021
+    - 1022
+    - 1023
+    - 1024
+    - 1025
+    - 1026
+    - 1027
+    - 1028
+    - 1029
+    - 1030
+
+# Dimensionless multi-objective Hamiltonian and physical guardrails
+hamiltonian:
+  pareto_weights_2d:
+    - name: "pareto_D100_E000"
+      w_D: 1.00
+      w_E: 0.00
+      w_W: 0.00
+      beta_min: 2.5
+      beta_max: 45.0
+    - name: "pareto_D075_E025"
+      w_D: 0.75
+      w_E: 0.25
+      w_W: 0.00
+    - name: "pareto_D050_E050"
+      w_D: 0.50
+      w_E: 0.50
+      w_W: 0.00
+    - name: "pareto_D025_E075"
+      w_D: 0.25
+      w_E: 0.75
+      w_W: 0.00
+      beta_min: 4.0
+      beta_max: 80.0
+    - name: "pareto_D000_E100"
+      w_D: 0.00
+      w_E: 1.00
+      w_W: 0.00
+  ablation_stops:
+    name: "ablation_D040_E040_W020"
+    w_D: 0.40
+    w_E: 0.40
+    w_W: 0.20
+    beta_min: 3.0
+    beta_max: 55.0
+  guardrails:
+    lambda_tp: 10.0
+    lambda_col: 5.0
+    lambda_ins: 20.0
+    lambda_cross: 15.0
+    kappa_cross: 1.12      # Within [1.10, 1.15] to prevent cross-street asphyxiation
+
+# Non-Reversible Parallel Tempering (PT-DEO, Syed et al. 2021)
+pt_deo:
+  n_replicas: 6            # Aligns M * C_ind = 6 * 2 = 12 in 1 exact wave on --workers 12
+  beta_min: 5.0            # Hot replica explores Q freely without jammed H>1.5 traps
+  beta_max: 95.0           # Cold replica sharpens minima while avoiding 1s-grid freeze
+  swap_interval: 1         # Every-sweep DEO non-reversible swaps (Syed et al. 2021 ballistic regime)
+  adapt_interval: 15       # 10 Robbins-Monro + Syed Lambda rounds strictly during burn-in
+  rm_gain: 0.50            # Robbins-Monro step-size adaptation gain (frozen after burn-in)
+  burnin_sweeps: 150       # Adaptation allowed ONLY during burn-in, then strictly frozen
+  sampling_sweeps: 450     # 450 stationary samples/chain (600 sweeps total)
+  n_independent_runs: 2    # C_ind >= 2 for Split-Rhat diagnostics
+  checkpoint_interval: 20
+  proposal_probs:
+    phi: 0.45
+    split: 0.40
+    cycle: 0.15
+  phi_subset_sizes: [1, 2, 3]
+  phi_adjacent_prob: 0.50
+  split_subset_sizes: [1, 2]
+  initial_step_sizes:
+    sigma_phi: 0.06
+    sigma_s: 0.08
+    sigma_c: 4.0
+  target_accept_intra: [0.23, 0.40]
+  target_accept_swap: [0.25, 0.45]
+  rhat_threshold: 1.05
+
+# Final 30-seed evaluation & surrogate safety thresholds
+evaluation:
+  fcd_begin_s: 900
+  fcd_max_leader_distance_m: 150.0
+  ttc_threshold_s: 1.5
+  pet_threshold_s: 1.5
+  stop_speed_threshold_mps: 0.1
+  significance_alpha: 0.05
+  figure_dpi: 300

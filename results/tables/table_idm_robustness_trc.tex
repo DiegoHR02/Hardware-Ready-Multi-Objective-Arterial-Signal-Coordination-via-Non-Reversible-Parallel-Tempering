@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.2pt}
+\caption{Out-of-sample car-following robustness under ballistic IDM ($\Delta t = 0.25\text{ s}$, FCD at $1\text{ Hz}$, $K=30$ independent seeds, $1.0\times$ base demand, $8\%$ heavy vehicles) on MEX-281.}
+\label{tab:mex281_idm_robustness}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Controller & $D_{\text{net}}$ (s) & $\text{CO}_2$ (kg) & $\text{CO}_{2,\text{cross}}$ (kg) & Stops & $\text{TTC}<1.5\text{ s}$ & MBRF & Col. \\
+\midrule
+Field & 722,960 [228,219]$^{\dagger\dagger\dagger}$ & 4,993.8 [632.9]$^{\dagger\dagger\dagger}$ & 863.9 [110.6]$^{\dagger\dagger\dagger}$ & 16,639 [4,482]$^{\dagger\dagger\dagger}$ & 107 [17]$^{\dagger\dagger\dagger}$ & 11.57 [1.45]$^{\dagger\dagger\dagger}$ & 112 \\
+Webster-Iso & 394,445 [52,046] (-45.4\%)$^{***\dagger\dagger\dagger}$ & 4,132.0 [228.8] (-17.3\%)$^{***\dagger\dagger\dagger}$ & 683.4 [153.3] (-20.9\%)$^{***\dagger\dagger\dagger}$ & 10,285 [1,050] (-38.2\%)$^{***\dagger\dagger\dagger}$ & 137 [16] (+28.0\%)$^{***}$ & 14.36 [0.66] (+24.1\%)$^{***\dagger\dagger\dagger}$ & 58 \\
+Webster-Coord & 318,330 [43,293] (-56.0\%)$^{***}$ & 3,901.6 [265.7] (-21.9\%)$^{***}$ & 515.9 [111.9] (-40.3\%)$^{***}$ & 8,486 [975] (-49.0\%)$^{***}$ & 132 [14] (+22.9\%)$^{***}$ & 15.16 [0.72] (+31.0\%)$^{***}$ & 11 \\
+Actuated & 780,228 [460,177] (+7.9\%)$^{\dagger\dagger\dagger}$ & 4,925.8 [1,115.6] (-1.4\%)$^{\dagger\dagger\dagger}$ & 908.6 [147.4] (+5.2\%)$^{\dagger\dagger\dagger}$ & 9,616 [3,700] (-42.2\%)$^{***\dagger\dagger}$ & 116 [19] (+7.9\%)$^{\dagger\dagger\dagger}$ & 11.43 [2.55] (-1.2\%)$^{\dagger\dagger\dagger}$ & 62 \\
+Max-Pressure & 548,212 [83,001] (-24.2\%)$^{***\dagger\dagger\dagger}$ & 4,496.3 [325.8] (-10.0\%)$^{***\dagger\dagger\dagger}$ & 1,004.3 [87.4] (+16.3\%)$^{***\dagger\dagger\dagger}$ & 9,168 [1,582] (-44.9\%)$^{***\dagger\dagger\dagger}$ & \textbf{90} [9] (-15.4\%)$^{***\dagger\dagger\dagger}$ & 12.83 [0.73] (+10.8\%)$^{***\dagger\dagger\dagger}$ & 88 \\
+\midrule
+PT-DEO (D100) & 317,116 [38,000] (-56.1\%)$^{***}$ & 3,880.3 [247.6] (-22.3\%)$^{***}$ & 445.9 [42.7] (-48.4\%)$^{***\dagger\dagger\dagger}$ & 6,848 [747] (-58.8\%)$^{***\dagger\dagger\dagger}$ & 112 [16] (+5.1\%)$^{\dagger\dagger\dagger}$ & 15.10 [0.64] (+30.5\%)$^{***}$ & 19 \\
+PT-DEO (D75/E25) & 373,971 [55,590] (-48.3\%)$^{***\dagger\dagger\dagger}$ & 4,077.9 [265.3] (-18.3\%)$^{***\dagger\dagger\dagger}$ & 532.1 [131.3] (-38.4\%)$^{***}$ & 9,253 [1,428] (-44.4\%)$^{***\dagger\dagger\dagger}$ & 175 [16] (+63.6\%)$^{***\dagger\dagger\dagger}$ & 14.49 [0.79] (+25.3\%)$^{***\dagger\dagger\dagger}$ & 49 \\
+PT-DEO (D50/E50) & 310,194 [29,666] (-57.1\%)$^{***}$ & 3,880.5 [240.4] (-22.3\%)$^{***}$ & \textbf{392.0} [36.7] (-54.6\%)$^{***\dagger\dagger\dagger}$ & 8,076 [641] (-51.5\%)$^{***\dagger\dagger\dagger}$ & 114 [21] (+6.1\%)$^{\dagger\dagger\dagger}$ & 15.21 [0.52] (+31.4\%)$^{***}$ & 4 \\
+PT-DEO (D25/E75) & 300,215 [30,666] (-58.5\%)$^{***\dagger\dagger\dagger}$ & \textbf{3,821.3} [257.2] (-23.5\%)$^{***\dagger\dagger\dagger}$ & 436.2 [43.5] (-49.5\%)$^{***\dagger\dagger\dagger}$ & 7,056 [650] (-57.6\%)$^{***\dagger\dagger\dagger}$ & 113 [21] (+5.6\%)$^{\dagger\dagger}$ & 15.34 [0.59] (+32.5\%)$^{***\dagger\dagger\dagger}$ & 10 \\
+PT-DEO (E100) & 318,462 [46,079] (-56.0\%)$^{***}$ & 3,899.0 [287.7] (-21.9\%)$^{***}$ & 446.8 [69.1] (-48.3\%)$^{***\dagger\dagger\dagger}$ & 7,286 [787] (-56.2\%)$^{***\dagger\dagger\dagger}$ & 111 [15] (+3.7\%)$^{\dagger\dagger\dagger}$ & 15.04 [0.64] (+30.0\%)$^{***}$ & 11 \\
+PT-DEO (D40/E40/W20) & \textbf{296,548} [27,638] (-59.0\%)$^{***\dagger\dagger\dagger}$ & 3,844.1 [235.4] (-23.0\%)$^{***\dagger\dagger\dagger}$ & 421.6 [29.3] (-51.2\%)$^{***\dagger\dagger\dagger}$ & \textbf{6,394} [542] (-61.6\%)$^{***\dagger\dagger\dagger}$ & 98 [30] (-7.9\%)$^{*\dagger\dagger\dagger}$ & \textbf{15.35} [0.55] (+32.6\%)$^{***\dagger\dagger\dagger}$ & \textbf{3} \\
+\midrule
+\textit{Friedman $p$} & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ & $<10^{-3}$ \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+Values report median [IQR] across $K=30$ paired CRN test seeds (percentage relative to \texttt{Field}; bold marks column best; \texttt{Col.} reports total collisions summed over all $K$ seeds). Two-sided paired Wilcoxon signed-rank tests with Holm--Bonferroni correction (the sign of percentage changes relative to \texttt{Field} or direct median comparison indicates improvement versus degradation): $^{*}, ^{**}, ^{***}$ denote $p_{\text{adj}}<0.05, 0.01, 0.001$ vs.\ \texttt{Field}; $^{\dagger}, ^{\dagger\dagger}, ^{\dagger\dagger\dagger}$ denote $p_{\text{adj}}<0.05, 0.01, 0.001$ vs.\ \texttt{Webster-Coord}.
+\end{minipage}
+\end{table*}
