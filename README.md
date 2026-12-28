@@ -22,8 +22,8 @@ Reproducible scientific benchmark accompanying the manuscript:
 ## Verified Computational Environment (No GPU Required)
 
 All optimizations and evaluations were executed on a standard consumer laptop without GPU acceleration:
-- **CPU:** Intel Core Ultra 7 155H (16 physical cores / 22 logical threads)
-- **OS / Memory:** Ubuntu 24.04 LTS on WSL2 (`Linux 6.18.58.1-microsoft-standard-WSL2`), 7.5 GiB RAM + 2.0 GiB swap, 3.8 GiB `/dev/shm` tmpfs
+- **CPU:** Intel(R) Core(TM) Ultra 7 155H (3.80 GHz, 16 physical cores / 22 logical threads, x64-based PC)
+- **OS / Memory:** 16.0 GB installed physical RAM; Ubuntu 24.04 LTS under WSL2 (`Linux 6.18.58.1-microsoft-standard-WSL2`, 7.5 GiB RAM allocated to the Linux subsystem, 2.0 GiB swap, 3.8 GiB `/dev/shm` tmpfs)
 - **Simulator:** Eclipse SUMO `1.29.0` (headless `libsumo`, Python `3.12.3`)
 - **Measured Wall Times (12 `spawn` workers, `5.64x` speedup over single-core `12.55 s/sim`):** `1.63 h` (`0.7x`), `2.91–4.05 h` per Pareto point (`1.0x`), `3.84 h` (`1.2x`), and `~1.5 h` for the complete 1,470-simulation 30-seed paired evaluation.
 
